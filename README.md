@@ -4,17 +4,17 @@
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/yuzhou) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
-宇宙云（YuZhou）提供直连与 IPLC 机场订阅，常见叫法包括“YuZhou VPN”“宇宙云梯子”和“宇宙云机场”。可将订阅导入兼容客户端，再使用其中的代理节点；选择时可先按预算和用量筛选方案，再核对机场页面公开的线路与解锁范围。
-
 > [!NOTE]
 > **30 秒看懂宇宙云**
 >
-> - **最低门槛**：60GB/月年付小包 ¥96；另有 50GB 月付小包 ¥12.5。
-> - **核心特点**：页面列出直连与 IPLC，月度套餐从 120GB 延伸到 1TB。
-> - **优惠与场景**：页面列有 8 折码，并说明支持主流流媒体、AI 与兼容客户端。
+> [访问官网](https://eoht.net/serve/airport/yuzhou) · [查看套餐与优惠](#yuzhou-vpn-plans) · [了解线路怎么选](https://eoht.net/serve/routes/selection) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> [查看套餐与优惠](#yuzhou-vpn-plans) · [了解线路怎么选](https://eoht.net/serve/routes/selection) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> - **入门方案**：年付小包 ¥96/年、60GB/月；另有 ¥12.5/月、50GB 的月付小包，可按预算与用量选择。
+> - **服务方式**：页面列有直连与 IPLC，订阅可导入兼容客户端；月度套餐从 120GB 延伸到 1TB。
+> - **优惠与场景**：页面列有 8 折码，并说明支持主流流媒体与 AI；购买前核对套餐、优惠适用条件及公开的线路与解锁范围。
 >
+
+宇宙云（YuZhou）提供直连与 IPLC 机场订阅，常见叫法包括“YuZhou VPN”“宇宙云梯子”和“宇宙云机场”。可将订阅导入兼容客户端，再使用其中的代理节点；选择时可先按预算和用量筛选方案，再核对机场页面公开的线路与解锁范围。
 
 <a id="yuzhou-official-website"></a>
 
