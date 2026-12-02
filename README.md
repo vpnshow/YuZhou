@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂宇宙云**
 >
-> [访问官网](https://eoht.net/serve/airport/yuzhou) · [查看套餐与优惠](#yuzhou-vpn-plans) · [了解线路怎么选](https://eoht.net/serve/routes/selection) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/yuzhou" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#yuzhou-vpn-plans) · [了解线路怎么选](https://eoht.net/serve/routes/selection) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：年付小包 ¥96/年、60GB/月；另有 ¥12.5/月、50GB 的月付小包，可按预算与用量选择。
 > - **服务方式**：页面列有直连与 IPLC，订阅可导入兼容客户端；月度套餐从 120GB 延伸到 1TB。
