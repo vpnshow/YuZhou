@@ -1,6 +1,6 @@
 <a id="yuzhou-vpn-review"></a>
 
-# 宇宙云(YuZhou)VPN官网注册地址｜线路资料｜价格与套餐详解
+# 宇宙云机场（YuZhou）VPN评测：官网入口、直连与 IPLC 套餐
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/yuzhou) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -11,10 +11,10 @@
 >
 > - **入门方案**：年付小包 ¥96/年、60GB/月；另有 ¥12.5/月、50GB 的月付小包，可按预算与用量选择。
 > - **服务方式**：页面列有直连与 IPLC，订阅可导入兼容客户端；月度套餐从 120GB 延伸到 1TB。
-> - **优惠与场景**：页面列有 8 折码，并说明支持主流流媒体与 AI；购买前核对套餐、优惠适用条件及公开的线路与解锁范围。
+> - **新人优惠**：新用户使用 `YUZHOU553` 享 8 折，符合条件的年付套餐按表列年付价再打折。
 >
 
-宇宙云（YuZhou）提供直连与 IPLC 机场订阅，常见叫法包括“YuZhou VPN”“宇宙云梯子”和“宇宙云机场”。可将订阅导入兼容客户端，再使用其中的代理节点；选择时可先按预算和用量筛选方案，再核对机场页面公开的线路与解锁范围。
+宇宙云（YuZhou）提供直连与 IPLC 机场订阅。两个小包每月分别提供 50GB 和 60GB，更高用量可从每月 120GB 的常规套餐起选。
 
 <a id="yuzhou-official-website"></a>
 
@@ -34,7 +34,7 @@
 
 - 页面列出的原生 IP 节点支持 **Netflix、Disney+、HBO Max、YouTube、Spotify、Hulu** 等平台；
 - 页面列出的 AI 与内容服务包括 **ChatGPT、Copilot、Gemini、TikTok**；
-- 可导入 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**；
+- 可导入 **Clash、Clash Meta、Sing-box、v2rayN、Shadowrocket**。拿到订阅地址后，可[按设备查看客户端下载与导入教程](https://eoht.net/serve/antiwall/summary)。
 - 节点覆盖香港、台湾、日本、新加坡、美国、英国及其他页面所列地区。
 
 <a id="yuzhou-vpn-plans"></a>
@@ -74,7 +74,7 @@
 
 直连与 IPLC 是页面列出的线路类型，实际体验会受到本地运营商、入口、节点负载和使用时段影响。可先阅读[直连、中转与专线选择指南](https://eoht.net/serve/routes/selection)，再按自己的常用时段测试。
 
-还可比较[星岛梦](https://eoht.net/serve/airport/xdm)和[边缘节点](https://eoht.net/serve/airport/edgenova)的套餐与线路，并查看[流媒体指南](https://eoht.net/streaming/summary)、[AI 指南](https://eoht.net/ai/summary)及[客户端教程](https://eoht.net/serve/antiwall/summary)。
+还可比较[星岛梦](https://eoht.net/serve/airport/xdm)和[边缘节点](https://eoht.net/serve/airport/edgenova)，并查看[流媒体指南](https://eoht.net/streaming/summary)及[AI 指南](https://eoht.net/ai/summary)。
 
 [立即购买宇宙云套餐](https://eoht.net/serve/airport/yuzhou)
 
