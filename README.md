@@ -24,8 +24,6 @@
 
 [立即购买宇宙云套餐](https://eoht.net/serve/airport/yuzhou)
 
-**本页汇总宇宙云(YuZhou)机场推广注册入口、套餐价格、优惠码与公开线路说明；购买前请以结算页信息为准。**
-
 <a id="yuzhou-airport-overview"></a>
 
 ## 宇宙云(YuZhou)VPN机场怎么样？直连、IPLC与适用人群
